@@ -4,6 +4,23 @@
 
 ![Illustration](../images/global-infrastructure.png)
 
+## Lecture map
+
+| Lecture | Topic | Learning activities |
+|---|---|---|
+| 03.01 | Google Cloud ecosystem and product families | Watch, read, practise, check |
+| 03.02 | Projects and organizations overview | Watch, read, practise, check |
+| 03.03 | Google global network | Watch, read, practise, check |
+| 03.04 | Selecting products by workload | Watch, read, practise, check |
+| 03.05 | Google Cloud versus Workspace | Watch, read, practise, check |
+
+## How to learn
+
+1. Watch the corresponding presentation.
+2. Read the in-depth lesson.
+3. Complete the linked lab and capture evidence.
+4. Answer the self-check questions.
+
 ## Learning objectives
 
 - Explain the principles and terminology of google cloud overview.

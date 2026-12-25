@@ -4,6 +4,23 @@
 
 ![Illustration](../images/global-infrastructure.png)
 
+## Lecture map
+
+| Lecture | Topic | Learning activities |
+|---|---|---|
+| 18.01 | Availability and fault domains | Watch, read, practise, check |
+| 18.02 | Multi-zone and multi-region design | Watch, read, practise, check |
+| 18.03 | RTO and RPO | Watch, read, practise, check |
+| 18.04 | Backups and replication | Watch, read, practise, check |
+| 18.05 | Disaster recovery drills and failover | Watch, read, practise, check |
+
+## How to learn
+
+1. Watch the corresponding presentation.
+2. Read the in-depth lesson.
+3. Complete the linked lab and capture evidence.
+4. Answer the self-check questions.
+
 ## Learning objectives
 
 - Explain the principles and terminology of high availability and disaster recovery.

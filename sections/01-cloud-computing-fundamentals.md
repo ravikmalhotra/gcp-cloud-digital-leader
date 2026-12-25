@@ -4,6 +4,29 @@
 
 ![Illustration](../images/global-infrastructure.png)
 
+## Lecture map
+
+| Lecture | Topic | Learning activities |
+|---|---|---|
+| 01.01 | Cloud computing and the NIST characteristics | Watch, read, practise, check |
+| 01.02 | Virtualization and abstraction | Watch, read, practise, check |
+| 01.03 | Public cloud | Watch, read, practise, check |
+| 01.04 | Private cloud | Watch, read, practise, check |
+| 01.05 | Hybrid cloud | Watch, read, practise, check |
+| 01.06 | Multicloud | Watch, read, practise, check |
+| 01.07 | Infrastructure as a Service (IaaS) | Watch, read, practise, check |
+| 01.08 | Platform as a Service (PaaS) | Watch, read, practise, check |
+| 01.09 | Software as a Service (SaaS) | Watch, read, practise, check |
+| 01.10 | CapEx versus OpEx | Watch, read, practise, check |
+| 01.11 | Shared responsibility and cloud economics | Watch, read, practise, check |
+
+## How to learn
+
+1. Watch the corresponding presentation.
+2. Read the in-depth lesson.
+3. Complete the linked lab and capture evidence.
+4. Answer the self-check questions.
+
 ## Learning objectives
 
 - Explain the principles and terminology of cloud computing fundamentals.

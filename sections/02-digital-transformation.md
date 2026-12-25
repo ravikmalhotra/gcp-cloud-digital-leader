@@ -4,6 +4,23 @@
 
 ![Illustration](../images/global-infrastructure.png)
 
+## Lecture map
+
+| Lecture | Topic | Learning activities |
+|---|---|---|
+| 02.01 | Business drivers for cloud adoption | Watch, read, practise, check |
+| 02.02 | Cloud agility and time to market | Watch, read, practise, check |
+| 02.03 | Digital transformation strategy | Watch, read, practise, check |
+| 02.04 | Cloud operating model and organizational change | Watch, read, practise, check |
+| 02.05 | Industry use cases and value measurement | Watch, read, practise, check |
+
+## How to learn
+
+1. Watch the corresponding presentation.
+2. Read the in-depth lesson.
+3. Complete the linked lab and capture evidence.
+4. Answer the self-check questions.
+
 ## Learning objectives
 
 - Explain the principles and terminology of digital transformation.

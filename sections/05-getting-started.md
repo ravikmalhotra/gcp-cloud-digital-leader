@@ -4,6 +4,23 @@
 
 ![Illustration](../images/global-infrastructure.png)
 
+## Lecture map
+
+| Lecture | Topic | Learning activities |
+|---|---|---|
+| 05.01 | Cloud Console navigation | Watch, read, practise, check |
+| 05.02 | Cloud Shell and gcloud CLI | Watch, read, practise, check |
+| 05.03 | Creating projects and enabling APIs | Watch, read, practise, check |
+| 05.04 | Billing accounts and quotas | Watch, read, practise, check |
+| 05.05 | Resource labels and governance | Watch, read, practise, check |
+
+## How to learn
+
+1. Watch the corresponding presentation.
+2. Read the in-depth lesson.
+3. Complete the linked lab and capture evidence.
+4. Answer the self-check questions.
+
 ## Learning objectives
 
 - Explain the principles and terminology of getting started with google cloud.

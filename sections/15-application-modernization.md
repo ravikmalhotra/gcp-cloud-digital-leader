@@ -4,6 +4,24 @@
 
 ![Illustration](../images/global-infrastructure.png)
 
+## Lecture map
+
+| Lecture | Topic | Learning activities |
+|---|---|---|
+| 15.01 | Migration assessment and strategies | Watch, read, practise, check |
+| 15.02 | Lift and shift versus refactoring | Watch, read, practise, check |
+| 15.03 | Microservices and APIs | Watch, read, practise, check |
+| 15.04 | Apigee and integration | Watch, read, practise, check |
+| 15.05 | CI CD and infrastructure as code | Watch, read, practise, check |
+| 15.06 | Hybrid and multicloud operations | Watch, read, practise, check |
+
+## How to learn
+
+1. Watch the corresponding presentation.
+2. Read the in-depth lesson.
+3. Complete the linked lab and capture evidence.
+4. Answer the self-check questions.
+
 ## Learning objectives
 
 - Explain the principles and terminology of application modernization.

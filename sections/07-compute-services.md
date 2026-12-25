@@ -4,6 +4,23 @@
 
 ![Illustration](../images/global-infrastructure.png)
 
+## Lecture map
+
+| Lecture | Topic | Learning activities |
+|---|---|---|
+| 07.01 | Compute Engine and machine families | Watch, read, practise, check |
+| 07.02 | VM lifecycle and persistent disks | Watch, read, practise, check |
+| 07.03 | Managed instance groups and autoscaling | Watch, read, practise, check |
+| 07.04 | Spot VMs and pricing | Watch, read, practise, check |
+| 07.05 | Choosing compute platforms | Watch, read, practise, check |
+
+## How to learn
+
+1. Watch the corresponding presentation.
+2. Read the in-depth lesson.
+3. Complete the linked lab and capture evidence.
+4. Answer the self-check questions.
+
 ## Learning objectives
 
 - Explain the principles and terminology of compute services.

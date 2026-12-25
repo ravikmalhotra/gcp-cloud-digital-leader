@@ -4,6 +4,24 @@
 
 ![Illustration](../images/global-infrastructure.png)
 
+## Lecture map
+
+| Lecture | Topic | Learning activities |
+|---|---|---|
+| 09.01 | VPC global scope and regional subnets | Watch, read, practise, check |
+| 09.02 | IP addressing and routing | Watch, read, practise, check |
+| 09.03 | Firewall policies | Watch, read, practise, check |
+| 09.04 | Cloud DNS | Watch, read, practise, check |
+| 09.05 | Cloud VPN and Interconnect | Watch, read, practise, check |
+| 09.06 | Cloud Load Balancing and CDN | Watch, read, practise, check |
+
+## How to learn
+
+1. Watch the corresponding presentation.
+2. Read the in-depth lesson.
+3. Complete the linked lab and capture evidence.
+4. Answer the self-check questions.
+
 ## Learning objectives
 
 - Explain the principles and terminology of networking fundamentals.

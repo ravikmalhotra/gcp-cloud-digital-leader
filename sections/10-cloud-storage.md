@@ -4,6 +4,23 @@
 
 ![Illustration](../images/global-infrastructure.png)
 
+## Lecture map
+
+| Lecture | Topic | Learning activities |
+|---|---|---|
+| 10.01 | Object block and file storage | Watch, read, practise, check |
+| 10.02 | Cloud Storage buckets and locations | Watch, read, practise, check |
+| 10.03 | Storage classes and lifecycle | Watch, read, practise, check |
+| 10.04 | Access controls and signed URLs | Watch, read, practise, check |
+| 10.05 | Backup retention and object versioning | Watch, read, practise, check |
+
+## How to learn
+
+1. Watch the corresponding presentation.
+2. Read the in-depth lesson.
+3. Complete the linked lab and capture evidence.
+4. Answer the self-check questions.
+
 ## Learning objectives
 
 - Explain the principles and terminology of cloud storage.

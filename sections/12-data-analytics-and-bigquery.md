@@ -4,6 +4,24 @@
 
 ![Illustration](../images/global-infrastructure.png)
 
+## Lecture map
+
+| Lecture | Topic | Learning activities |
+|---|---|---|
+| 12.01 | Data lakes and warehouses | Watch, read, practise, check |
+| 12.02 | BigQuery architecture and SQL | Watch, read, practise, check |
+| 12.03 | Data ingestion with Pub/Sub | Watch, read, practise, check |
+| 12.04 | Dataflow processing | Watch, read, practise, check |
+| 12.05 | Looker and dashboards | Watch, read, practise, check |
+| 12.06 | Governance and data quality | Watch, read, practise, check |
+
+## How to learn
+
+1. Watch the corresponding presentation.
+2. Read the in-depth lesson.
+3. Complete the linked lab and capture evidence.
+4. Answer the self-check questions.
+
 ## Learning objectives
 
 - Explain the principles and terminology of data analytics and bigquery.

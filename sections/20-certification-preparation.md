@@ -4,6 +4,23 @@
 
 ![Illustration](../images/global-infrastructure.png)
 
+## Lecture map
+
+| Lecture | Topic | Learning activities |
+|---|---|---|
+| 20.01 | Exam scope and domain mapping | Watch, read, practise, check |
+| 20.02 | Business scenario decision making | Watch, read, practise, check |
+| 20.03 | Product selection practice | Watch, read, practise, check |
+| 20.04 | Exam strategy and common traps | Watch, read, practise, check |
+| 20.05 | Revision checklist and next learning paths | Watch, read, practise, check |
+
+## How to learn
+
+1. Watch the corresponding presentation.
+2. Read the in-depth lesson.
+3. Complete the linked lab and capture evidence.
+4. Answer the self-check questions.
+
 ## Learning objectives
 
 - Explain the principles and terminology of certification preparation.

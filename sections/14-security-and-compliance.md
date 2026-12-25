@@ -4,6 +4,24 @@
 
 ![Illustration](../images/cloud-security.png)
 
+## Lecture map
+
+| Lecture | Topic | Learning activities |
+|---|---|---|
+| 14.01 | Shared responsibility and defense in depth | Watch, read, practise, check |
+| 14.02 | IAM and zero trust | Watch, read, practise, check |
+| 14.03 | Encryption and Cloud KMS | Watch, read, practise, check |
+| 14.04 | Security Command Center | Watch, read, practise, check |
+| 14.05 | Cloud Armor and network protection | Watch, read, practise, check |
+| 14.06 | Compliance and data governance | Watch, read, practise, check |
+
+## How to learn
+
+1. Watch the corresponding presentation.
+2. Read the in-depth lesson.
+3. Complete the linked lab and capture evidence.
+4. Answer the self-check questions.
+
 ## Learning objectives
 
 - Explain the principles and terminology of security and compliance.

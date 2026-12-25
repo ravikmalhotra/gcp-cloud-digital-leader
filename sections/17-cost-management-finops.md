@@ -4,6 +4,23 @@
 
 ![Illustration](../images/global-infrastructure.png)
 
+## Lecture map
+
+| Lecture | Topic | Learning activities |
+|---|---|---|
+| 17.01 | Cloud pricing fundamentals | Watch, read, practise, check |
+| 17.02 | Billing reports and budgets | Watch, read, practise, check |
+| 17.03 | Committed use and sustained use discounts | Watch, read, practise, check |
+| 17.04 | Rightsizing and idle resource cleanup | Watch, read, practise, check |
+| 17.05 | TCO and FinOps governance | Watch, read, practise, check |
+
+## How to learn
+
+1. Watch the corresponding presentation.
+2. Read the in-depth lesson.
+3. Complete the linked lab and capture evidence.
+4. Answer the self-check questions.
+
 ## Learning objectives
 
 - Explain the principles and terminology of cost management and finops.

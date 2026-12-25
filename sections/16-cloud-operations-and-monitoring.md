@@ -4,6 +4,23 @@
 
 ![Illustration](../images/global-infrastructure.png)
 
+## Lecture map
+
+| Lecture | Topic | Learning activities |
+|---|---|---|
+| 16.01 | Cloud Monitoring metrics and dashboards | Watch, read, practise, check |
+| 16.02 | Cloud Logging and log routing | Watch, read, practise, check |
+| 16.03 | Alerting and incident response | Watch, read, practise, check |
+| 16.04 | SRE and service level indicators | Watch, read, practise, check |
+| 16.05 | SLO SLA and error budgets | Watch, read, practise, check |
+
+## How to learn
+
+1. Watch the corresponding presentation.
+2. Read the in-depth lesson.
+3. Complete the linked lab and capture evidence.
+4. Answer the self-check questions.
+
 ## Learning objectives
 
 - Explain the principles and terminology of cloud operations and monitoring.

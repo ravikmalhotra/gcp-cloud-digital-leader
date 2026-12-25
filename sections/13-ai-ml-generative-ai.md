@@ -4,6 +4,24 @@
 
 ![Illustration](../images/global-infrastructure.png)
 
+## Lecture map
+
+| Lecture | Topic | Learning activities |
+|---|---|---|
+| 13.01 | AI ML deep learning and generative AI | Watch, read, practise, check |
+| 13.02 | Model lifecycle and evaluation | Watch, read, practise, check |
+| 13.03 | Gemini models and prompting | Watch, read, practise, check |
+| 13.04 | Vertex AI and managed AI services | Watch, read, practise, check |
+| 13.05 | RAG and grounding | Watch, read, practise, check |
+| 13.06 | Responsible AI and model security | Watch, read, practise, check |
+
+## How to learn
+
+1. Watch the corresponding presentation.
+2. Read the in-depth lesson.
+3. Complete the linked lab and capture evidence.
+4. Answer the self-check questions.
+
 ## Learning objectives
 
 - Explain the principles and terminology of ai ml and generative ai.

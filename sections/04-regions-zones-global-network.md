@@ -4,6 +4,24 @@
 
 ![Illustration](../images/global-infrastructure.png)
 
+## Lecture map
+
+| Lecture | Topic | Learning activities |
+|---|---|---|
+| 04.01 | Regions and zones | Watch, read, practise, check |
+| 04.02 | Region naming and selection | Watch, read, practise, check |
+| 04.03 | Zonal regional and global resources | Watch, read, practise, check |
+| 04.04 | Latency and data residency | Watch, read, practise, check |
+| 04.05 | Google global backbone and edge | Watch, read, practise, check |
+| 04.06 | Multi-zone architecture | Watch, read, practise, check |
+
+## How to learn
+
+1. Watch the corresponding presentation.
+2. Read the in-depth lesson.
+3. Complete the linked lab and capture evidence.
+4. Answer the self-check questions.
+
 ## Learning objectives
 
 - Explain the principles and terminology of regions zones and global network.

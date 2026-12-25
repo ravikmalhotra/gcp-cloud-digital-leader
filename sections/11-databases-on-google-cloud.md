@@ -4,6 +4,25 @@
 
 ![Illustration](../images/global-infrastructure.png)
 
+## Lecture map
+
+| Lecture | Topic | Learning activities |
+|---|---|---|
+| 11.01 | Relational versus NoSQL | Watch, read, practise, check |
+| 11.02 | Cloud SQL | Watch, read, practise, check |
+| 11.03 | AlloyDB | Watch, read, practise, check |
+| 11.04 | Spanner | Watch, read, practise, check |
+| 11.05 | Bigtable | Watch, read, practise, check |
+| 11.06 | Firestore | Watch, read, practise, check |
+| 11.07 | Database selection scenarios | Watch, read, practise, check |
+
+## How to learn
+
+1. Watch the corresponding presentation.
+2. Read the in-depth lesson.
+3. Complete the linked lab and capture evidence.
+4. Answer the self-check questions.
+
 ## Learning objectives
 
 - Explain the principles and terminology of databases on google cloud.

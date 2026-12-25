@@ -4,6 +4,23 @@
 
 ![Illustration](../images/cloud-security.png)
 
+## Lecture map
+
+| Lecture | Topic | Learning activities |
+|---|---|---|
+| 06.01 | Organizations folders projects and resources | Watch, read, practise, check |
+| 06.02 | IAM principals and role types | Watch, read, practise, check |
+| 06.03 | Service accounts and workload identity | Watch, read, practise, check |
+| 06.04 | Policy inheritance and least privilege | Watch, read, practise, check |
+| 06.05 | IAM audit and troubleshooting | Watch, read, practise, check |
+
+## How to learn
+
+1. Watch the corresponding presentation.
+2. Read the in-depth lesson.
+3. Complete the linked lab and capture evidence.
+4. Answer the self-check questions.
+
 ## Learning objectives
 
 - Explain the principles and terminology of resource hierarchy and iam.
