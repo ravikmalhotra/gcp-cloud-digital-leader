@@ -1,5 +1,7 @@
 <!-- COURSE-BRAND-START -->
-# MODULE 04 OF 20
+<div align="center">
+
+# MODULE 04
 
 ## Regions Zones and Global Network
 
@@ -7,8 +9,12 @@
 
 ![Level](https://img.shields.io/badge/level-foundation_to_practitioner-2ea44f) ![Labs](https://img.shields.io/badge/labs-guided-orange) ![Status](https://img.shields.io/badge/status-review_draft-blue)
 
-**Course progress:** ■■■■□□□□□□□□□□□□□□□□ &nbsp; *Module 4 of 20*
+**Course progress: 4 / 20 modules**
+
+</div>
 <!-- COURSE-BRAND-END -->
+
+---
 
 ---
 

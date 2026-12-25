@@ -1,5 +1,7 @@
 <!-- COURSE-BRAND-START -->
-# MODULE 17 OF 20
+<div align="center">
+
+# MODULE 17
 
 ## Cost Management and FinOps
 
@@ -7,8 +9,12 @@
 
 ![Level](https://img.shields.io/badge/level-foundation_to_practitioner-2ea44f) ![Labs](https://img.shields.io/badge/labs-guided-orange) ![Status](https://img.shields.io/badge/status-review_draft-blue)
 
-**Course progress:** ■■■■■■■■■■■■■■■■■□□□ &nbsp; *Module 17 of 20*
+**Course progress: 17 / 20 modules**
+
+</div>
 <!-- COURSE-BRAND-END -->
+
+---
 
 ---
 

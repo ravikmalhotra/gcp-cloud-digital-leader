@@ -1,5 +1,7 @@
 <!-- COURSE-BRAND-START -->
-# MODULE 13 OF 20
+<div align="center">
+
+# MODULE 13
 
 ## AI ML and Generative AI
 
@@ -7,8 +9,12 @@
 
 ![Level](https://img.shields.io/badge/level-foundation_to_practitioner-2ea44f) ![Labs](https://img.shields.io/badge/labs-guided-orange) ![Status](https://img.shields.io/badge/status-review_draft-blue)
 
-**Course progress:** ■■■■■■■■■■■■■□□□□□□□ &nbsp; *Module 13 of 20*
+**Course progress: 13 / 20 modules**
+
+</div>
 <!-- COURSE-BRAND-END -->
+
+---
 
 ---
 
