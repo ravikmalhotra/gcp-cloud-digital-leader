@@ -1,4 +1,4 @@
-# GCP Cloud Digital Leader Practice Bank 3
+# GCP - Cloud Digital Leader by Ravi K Malhotra Practice Bank 3
 
 > 50 original educational questions. These are not leaked, official, or predicted exam questions.
 

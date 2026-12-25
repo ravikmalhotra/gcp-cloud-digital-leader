@@ -1,6 +1,20 @@
+<!-- COURSE-BRAND-START -->
+# MODULE 12 OF 20
+
+## Data Analytics and BigQuery
+
+### GCP - Cloud Digital Leader by Ravi K Malhotra
+
+![Level](https://img.shields.io/badge/level-foundation_to_practitioner-2ea44f) ![Labs](https://img.shields.io/badge/labs-guided-orange) ![Status](https://img.shields.io/badge/status-review_draft-blue)
+
+**Course progress:** ■■■■■■■■■■■■□□□□□□□□ &nbsp; *Module 12 of 20*
+<!-- COURSE-BRAND-END -->
+
+---
+
 # 12. Data Analytics and BigQuery
 
-> **Course:** GCP Cloud Digital Leader | **Audience:** Beginners, business leaders, practitioners
+> **Course:** GCP - Cloud Digital Leader by Ravi K Malhotra | **Audience:** Beginners, business leaders, practitioners
 
 ![Illustration](../images/global-infrastructure.png)
 

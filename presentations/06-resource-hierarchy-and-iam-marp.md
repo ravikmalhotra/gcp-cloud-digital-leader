@@ -5,10 +5,14 @@ paginate: true
 size: 16:9
 ---
 
+
+<!-- COURSE-PRESENTATION-BRAND -->
+**GCP - Cloud Digital Leader by Ravi K Malhotra**
+
 <!-- _class: lead -->
 # 06. Resource Hierarchy and IAM
 
-**GCP Cloud Digital Leader | Visual lecture**
+**GCP - Cloud Digital Leader by Ravi K Malhotra | Visual lecture**
 
 ![width:700](../images/cloud-security.png)
 

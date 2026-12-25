@@ -1,6 +1,20 @@
+<!-- COURSE-BRAND-START -->
+# MODULE 03 OF 20
+
+## Google Cloud Overview
+
+### GCP - Cloud Digital Leader by Ravi K Malhotra
+
+![Level](https://img.shields.io/badge/level-foundation_to_practitioner-2ea44f) ![Labs](https://img.shields.io/badge/labs-guided-orange) ![Status](https://img.shields.io/badge/status-review_draft-blue)
+
+**Course progress:** ■■■□□□□□□□□□□□□□□□□□ &nbsp; *Module 3 of 20*
+<!-- COURSE-BRAND-END -->
+
+---
+
 # 03. Google Cloud Overview
 
-> **Course:** GCP Cloud Digital Leader | **Audience:** Beginners, business leaders, practitioners
+> **Course:** GCP - Cloud Digital Leader by Ravi K Malhotra | **Audience:** Beginners, business leaders, practitioners
 
 ![Illustration](../images/global-infrastructure.png)
 

@@ -1,4 +1,4 @@
-# GCP Cloud Digital Leader
+# GCP - Cloud Digital Leader by Ravi K Malhotra
 
 **Visual cloud fundamentals, certification preparation, and practical enterprise knowledge.**
 
