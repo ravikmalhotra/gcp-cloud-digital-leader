@@ -1,136 +1,309 @@
 ---
 marp: true
-theme: default
+theme: ravi-gcp
 paginate: true
 size: 16:9
-style: |
-  section { font-family: Aptos, Arial, sans-serif; font-size: 30px; color: #183153; padding: 52px; }
-  h1 { color: #1a73e8; font-size: 46px; }
-  h2 { font-size: 36px; }
-  strong { color: #188038; }
 ---
 
-# GCP Cloud Digital Leader
-## Section 01 · Cloud Computing Fundamentals
+<!-- _class: lead -->
+# 01. Cloud Computing Fundamentals
 
-![bg right:48%](../images/global-cloud.png)
+**GCP Cloud Digital Leader | Visual lecture**
+
+![width:700](../images/global-infrastructure.png)
 
 ---
 
-# Cloud computing: more than someone else’s servers
+# Cloud computing and the NIST characteristics
 
-- **What it means:** Cloud computing is on-demand access to computing capabilities such as processing, storage, databases, networking and managed .
-- **Example:** A retailer can add compute capacity during a festival sale and reduce it afterward instead of buying servers f.
-- **Remember:** Understand the business outcome and the trade-offs.
+**Concept**
 
----
-
-# Five characteristics of cloud
-
-- **What it means:** On-demand self-service, broad network access, resource pooling, rapid elasticity and measured service are useful characterist.
-- **Example:** A development team can provision a test environment in minutes and shut it down when testing finishes..
-- **Remember:** Understand the business outcome and the trade-offs.
+Cloud computing and the NIST characteristics is a core decision area within Cloud Computing Fundamentals. Start with the business requirement, identify the relevant Google Cloud capabilities, and distinguish customer configuration from provider-managed components.
 
 ---
 
-# Traditional IT versus cloud
+# Cloud computing and the NIST characteristics: architecture and example
 
-- **What it means:** Traditional on-premises infrastructure often requires capital procurement, rack space, power, hardware maintenance and capaci.
-- **Example:** Compare a fixed 100-server data center with a service that scales from 10 to 100 application instances when tr.
-- **Remember:** Understand the business outcome and the trade-offs.
+![width:740](../images/global-infrastructure.png)
 
 ---
 
-# CapEx, OpEx and total cost
+# Cloud computing and the NIST characteristics: apply it
 
-- **What it means:** Capital expenditure buys long-lived assets. Operating expenditure covers ongoing services and usage. Cloud often shifts cost .
-- **Example:** A low-utilization VM left running all month can cost more than a properly sized on-premises alternative..
-- **Remember:** Understand the business outcome and the trade-offs.
+**Business scenario**
 
----
+An enterprise team evaluates cloud computing and the nist characteristics for a new customer-facing application, documenting expected business value and operational constraints.
 
-# Scale up, scale out, scale back
+**Design checkpoint**
 
-- **What it means:** Scalability is the ability to support more load by adding resources. Elasticity is the ability to expand and contract capacit.
-- **Example:** An online shop adds more application instances during peak traffic and removes them overnight..
-- **Remember:** Understand the business outcome and the trade-offs.
+Validate security, availability, performance, cost, and governance before selecting the solution.
 
 ---
 
-# Availability and resilience
+# Virtualization and abstraction
 
-- **What it means:** Availability describes whether a service is accessible. Reliability describes consistent correct operation over time. Resilie.
-- **Example:** Three application instances in separate zones still depend on the database being resilient..
-- **Remember:** Understand the business outcome and the trade-offs.
+**Concept**
 
----
-
-# IaaS versus PaaS versus SaaS
-
-- **What it means:** IaaS exposes infrastructure primitives such as VMs and networking. PaaS abstracts more of the application platform and runtim.
-- **Example:** Compute Engine is IaaS-oriented; Cloud Run is a managed application runtime; Google Workspace is SaaS..
-- **Remember:** Understand the business outcome and the trade-offs.
+Virtualization and abstraction is a core decision area within Cloud Computing Fundamentals. Start with the business requirement, identify the relevant Google Cloud capabilities, and distinguish customer configuration from provider-managed components.
 
 ---
 
-# Public, private, hybrid and multicloud
+# Virtualization and abstraction: architecture and example
 
-- **What it means:** Public cloud provides shared provider infrastructure with logical isolation. Private cloud is dedicated to one organization. .
-- **Example:** A bank retains a legacy system on-premises while connecting it to Google Cloud analytics; a separate workload .
-- **Remember:** Understand the business outcome and the trade-offs.
+![width:740](../images/global-infrastructure.png)
 
 ---
 
-# Virtual machines, containers, serverless
+# Virtualization and abstraction: apply it
 
-- **What it means:** Virtual machines virtualize hardware with guest operating systems. Containers package application code and dependencies while.
-- **Example:** A legacy application runs on Compute Engine, a microservice runs in GKE, and an event-driven container runs on.
-- **Remember:** Understand the business outcome and the trade-offs.
+**Business scenario**
 
----
+An enterprise team evaluates virtualization and abstraction for a new customer-facing application, documenting expected business value and operational constraints.
 
-# Networking essentials
+**Design checkpoint**
 
-- **What it means:** IP addresses identify endpoints, DNS resolves names, latency is delay, bandwidth is transfer capacity and throughput is achie.
-- **Example:** A video service can use edge caching to reduce repeated long-distance transfers..
-- **Remember:** Understand the business outcome and the trade-offs.
+Validate security, availability, performance, cost, and governance before selecting the solution.
 
 ---
 
-# Security is shared
+# Public cloud
 
-- **What it means:** Google secures underlying infrastructure, while customers must configure access, protect data, select appropriate services an.
-- **Example:** A public storage bucket caused by an incorrect access policy is a customer configuration risk..
-- **Remember:** Understand the business outcome and the trade-offs.
+**Concept**
 
----
-
-# Migration strategies
-
-- **What it means:** Rehost, replatform, refactor, retain and retire represent different migration strategies. Transformation also involves operat.
-- **Example:** A company initially rehosts a legacy service, then refactors a high-demand component to Cloud Run..
-- **Remember:** Understand the business outcome and the trade-offs.
+Provider-owned shared infrastructure serves multiple tenants with logical isolation. Customers provision services on demand and pay according to pricing and usage.
 
 ---
 
-# Business outcomes and trade-offs
+# Public cloud: architecture and example
 
-- **What it means:** Evaluate agility, time to market, global reach, innovation, resilience and data-driven decisions against risks such as lock-i.
-- **Example:** A healthcare analytics project prioritizes residency, privacy and reliability before selecting compute product.
-- **Remember:** Understand the business outcome and the trade-offs.
+![width:740](../images/deployment-models.png)
 
 ---
 
-# Live lab: Cloud Shell
+# Public cloud: apply it
 
-- **What it means:** Evaluate agility, time to market, global reach, innovation, resilience and data-driven decisions against risks such as lock-i.
-- **Example:** A healthcare analytics project prioritizes residency, privacy and reliability before selecting compute product.
-- **Remember:** Understand the business outcome and the trade-offs.
+**Business scenario**
+
+An online retailer scales web capacity on Google Cloud during a seasonal sale.
+
+**Design checkpoint**
+
+Assess data residency, access boundaries, service quotas, cost, and the shared-responsibility boundary.
 
 ---
 
-# Five key takeaways
+# Private cloud
 
-- **What it means:** Evaluate agility, time to market, global reach, innovation, resilience and data-driven decisions against risks such as lock-i.
-- **Example:** A healthcare analytics project prioritizes residency, privacy and reliability before selecting compute product.
-- **Remember:** Understand the business outcome and the trade-offs.
+**Concept**
+
+Cloud-style automation and self-service are dedicated to one organization, hosted on premises or by a provider. Private does not automatically mean more secure.
+
+---
+
+# Private cloud: architecture and example
+
+![width:740](../images/deployment-models.png)
+
+---
+
+# Private cloud: apply it
+
+**Business scenario**
+
+A regulated organization runs dedicated virtualized workloads while retaining its own infrastructure team.
+
+**Design checkpoint**
+
+Consider capital expense, operational burden, elasticity limits, and governance.
+
+---
+
+# Hybrid cloud
+
+**Concept**
+
+Hybrid cloud integrates private or on-premises infrastructure with public cloud for a connected operating model. Connectivity, identity, and data movement are key design concerns.
+
+---
+
+# Hybrid cloud: architecture and example
+
+![width:740](../images/deployment-models.png)
+
+---
+
+# Hybrid cloud: apply it
+
+**Business scenario**
+
+A bank keeps a core system on premises and sends approved datasets to BigQuery for analytics.
+
+**Design checkpoint**
+
+Design identity federation, private connectivity, latency budgets, and failure handling.
+
+---
+
+# Multicloud
+
+**Concept**
+
+Multicloud uses services from more than one cloud provider. It can coexist with hybrid cloud, but adds operational complexity.
+
+---
+
+# Multicloud: architecture and example
+
+![width:740](../images/deployment-models.png)
+
+---
+
+# Multicloud: apply it
+
+**Business scenario**
+
+A company runs analytics on Google Cloud and separate workloads on another cloud.
+
+**Design checkpoint**
+
+Weigh portability against cross-cloud networking, egress cost, duplicated skills, and policy drift.
+
+---
+
+# Infrastructure as a Service (IaaS)
+
+**Concept**
+
+IaaS supplies virtualized compute, networking, and storage. The customer generally manages guest OS, middleware, applications, and data.
+
+---
+
+# Infrastructure as a Service (IaaS): architecture and example
+
+![width:740](../images/service-models.png)
+
+---
+
+# Infrastructure as a Service (IaaS): apply it
+
+**Business scenario**
+
+Compute Engine virtual machines support a legacy application requiring operating-system control.
+
+**Design checkpoint**
+
+Check OS patching, instance hardening, backups, scaling, and total cost.
+
+---
+
+# Platform as a Service (PaaS)
+
+**Concept**
+
+PaaS provides a managed application platform so teams focus on code and data while the provider operates more of the runtime and infrastructure.
+
+---
+
+# Platform as a Service (PaaS): architecture and example
+
+![width:740](../images/service-models.png)
+
+---
+
+# Platform as a Service (PaaS): apply it
+
+**Business scenario**
+
+A development team deploys an application to a managed runtime rather than maintaining VMs.
+
+**Design checkpoint**
+
+Confirm runtime constraints, portability, scaling model, and responsibility boundaries.
+
+---
+
+# Software as a Service (SaaS)
+
+**Concept**
+
+SaaS delivers a complete application to users. The provider operates the application stack while customers manage accounts, data, configuration, and usage.
+
+---
+
+# Software as a Service (SaaS): architecture and example
+
+![width:740](../images/service-models.png)
+
+---
+
+# Software as a Service (SaaS): apply it
+
+**Business scenario**
+
+A company adopts Google Workspace for collaboration.
+
+**Design checkpoint**
+
+Review identity, data retention, vendor terms, integration, and user lifecycle.
+
+---
+
+# CapEx versus OpEx
+
+**Concept**
+
+CapEx versus OpEx is a core decision area within Cloud Computing Fundamentals. Start with the business requirement, identify the relevant Google Cloud capabilities, and distinguish customer configuration from provider-managed components.
+
+---
+
+# CapEx versus OpEx: architecture and example
+
+![width:740](../images/global-infrastructure.png)
+
+---
+
+# CapEx versus OpEx: apply it
+
+**Business scenario**
+
+An enterprise team evaluates capex versus opex for a new customer-facing application, documenting expected business value and operational constraints.
+
+**Design checkpoint**
+
+Validate security, availability, performance, cost, and governance before selecting the solution.
+
+---
+
+# Shared responsibility and cloud economics
+
+**Concept**
+
+Cloud providers secure the underlying service infrastructure; customers remain accountable for their data, identities, configurations, and workload-specific controls. Exact responsibilities vary by service.
+
+---
+
+# Shared responsibility and cloud economics: architecture and example
+
+![width:740](../images/global-infrastructure.png)
+
+---
+
+# Shared responsibility and cloud economics: apply it
+
+**Business scenario**
+
+Compare customer patching duties for Compute Engine with managed Cloud Run.
+
+**Design checkpoint**
+
+Document control owners and verify IAM, encryption, monitoring, and compliance.
+
+---
+
+# Key takeaways
+
+- Start with business needs, then select cloud capabilities.
+- Know the responsibility boundary and deployment scope.
+- Check security, availability, latency, cost, and operations.
+
+**Next:** Review the lesson and complete the linked labs.

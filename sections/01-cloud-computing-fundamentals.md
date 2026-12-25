@@ -1,355 +1,434 @@
-# Section 01 · Cloud Computing Fundamentals
+# 01. Cloud Computing Fundamentals
 
-**GCP Cloud Digital Leader | Visual textbook + instructor-ready course**
+> **Course:** GCP Cloud Digital Leader | **Audience:** Beginners, business leaders, practitioners
 
-![Global cloud infrastructure](../images/global-cloud.png)
+![Illustration](../images/global-infrastructure.png)
 
-> [!IMPORTANT]
-> This is the **deep-learning edition**. The companion Marp file provides large-font slides for video teaching. GitHub Markdown itself cannot enforce presentation font sizes.
+## Learning objectives
 
-## Learning outcomes
+- Explain the principles and terminology of cloud computing fundamentals.
+- Match requirements to Google Cloud capabilities and tradeoffs.
+- Identify security, resilience, cost and operational responsibilities.
 
-- Explain what makes cloud computing different from remote hosting.
-- Compare service and deployment models using business examples.
-- Explain scalability, elasticity, availability and resilience.
-- Recognize cloud security and cost responsibilities.
-- Map cloud decisions to Google Cloud product categories.
+> [!NOTE]
+> Certification-essential ideas are marked **Exam focus**; deeper implementation considerations build practitioner knowledge.
 
-## Teaching flow
+## 01.01 Cloud computing and the NIST characteristics
 
-**Suggested delivery:** 90–120 minutes of concepts plus a 20-minute read-only lab. Use the companion presentation for on-camera teaching and this file for detailed student reading.
+### Core concept
 
----
+Cloud computing and the NIST characteristics is a core decision area within Cloud Computing Fundamentals. Start with the business requirement, identify the relevant Google Cloud capabilities, and distinguish customer configuration from provider-managed components.
 
-## 01. What is cloud computing?
+### What students should understand
 
-### The central idea
+- **Definition and scope:** Cloud computing and the NIST characteristics addresses a specific business or technical requirement.
+- **Decision criteria:** Start with workload constraints and required outcomes.
+- **Google Cloud context:** Match the service or architecture to its operational responsibilities.
+- **Tradeoffs:** Evaluate latency, security, availability, governance and pricing together.
 
-Cloud computing is on-demand access to computing capabilities such as processing, storage, databases, networking and managed software through a provider. The defining idea is not simply that servers are somewhere else. It is that capacity is provisioned through APIs, metered, managed and adjusted to business needs.
+### Real-world scenario
 
-### Remember these points
+An enterprise team evaluates cloud computing and the nist characteristics for a new customer-facing application, documenting expected business value and operational constraints.
 
-- Start with the business requirement, not a product name.
-- Distinguish what the cloud provider manages from what the customer controls.
-- Evaluate security, reliability, performance and cost together.
+### Architecture and design considerations
 
-### Real-world example
+Validate security, availability, performance, cost, and governance before selecting the solution.
 
-A retailer can add compute capacity during a festival sale and reduce it afterward instead of buying servers for the annual peak.
+### Teaching illustration
 
-### Instructor prompt
+![Cloud computing and the NIST characteristics visual](../images/global-infrastructure.png)
 
-Ask students: *What changes if the application grows tenfold, a zone becomes unavailable, or the data must remain in one jurisdiction?*
+### Exam focus
 
----
+- Distinguish this concept from adjacent Google Cloud products and deployment patterns.
+- Look for business requirements in scenario questions rather than memorizing names.
 
-## 02. Five essential cloud characteristics
+### Check your understanding
 
-### The central idea
-
-On-demand self-service, broad network access, resource pooling, rapid elasticity and measured service are useful characteristics for recognizing cloud offerings. They explain why cloud changes operating models, not merely equipment ownership.
-
-### Remember these points
-
-- Start with the business requirement, not a product name.
-- Distinguish what the cloud provider manages from what the customer controls.
-- Evaluate security, reliability, performance and cost together.
-
-### Real-world example
-
-A development team can provision a test environment in minutes and shut it down when testing finishes.
-
-### Instructor prompt
-
-Ask students: *What changes if the application grows tenfold, a zone becomes unavailable, or the data must remain in one jurisdiction?*
+1. How would you explain cloud computing and the nist characteristics to a nontechnical stakeholder?
+2. Which security, cost, and reliability questions would you ask before using it?
 
 ---
 
-## 03. Traditional IT versus cloud
+## 01.02 Virtualization and abstraction
 
-### The central idea
+### Core concept
 
-Traditional on-premises infrastructure often requires capital procurement, rack space, power, hardware maintenance and capacity planning. Public cloud shifts many infrastructure tasks to the provider, but customers still own architecture, configuration, identity, data and cost governance.
+Virtualization and abstraction is a core decision area within Cloud Computing Fundamentals. Start with the business requirement, identify the relevant Google Cloud capabilities, and distinguish customer configuration from provider-managed components.
 
-### Remember these points
+### What students should understand
 
-- Start with the business requirement, not a product name.
-- Distinguish what the cloud provider manages from what the customer controls.
-- Evaluate security, reliability, performance and cost together.
+- **Definition and scope:** Virtualization and abstraction addresses a specific business or technical requirement.
+- **Decision criteria:** Start with workload constraints and required outcomes.
+- **Google Cloud context:** Match the service or architecture to its operational responsibilities.
+- **Tradeoffs:** Evaluate latency, security, availability, governance and pricing together.
 
-### Real-world example
+### Real-world scenario
 
-Compare a fixed 100-server data center with a service that scales from 10 to 100 application instances when traffic changes.
+An enterprise team evaluates virtualization and abstraction for a new customer-facing application, documenting expected business value and operational constraints.
 
-### Instructor prompt
+### Architecture and design considerations
 
-Ask students: *What changes if the application grows tenfold, a zone becomes unavailable, or the data must remain in one jurisdiction?*
+Validate security, availability, performance, cost, and governance before selecting the solution.
 
----
+### Teaching illustration
 
-## 04. CapEx, OpEx and TCO
+![Virtualization and abstraction visual](../images/global-infrastructure.png)
 
-### The central idea
+### Exam focus
 
-Capital expenditure buys long-lived assets. Operating expenditure covers ongoing services and usage. Cloud often shifts cost patterns toward OpEx, but total cost of ownership includes migration, networking, licensing, people, support, resilience and governance. Pay-as-you-go is not synonymous with cheaper.
+- Distinguish this concept from adjacent Google Cloud products and deployment patterns.
+- Look for business requirements in scenario questions rather than memorizing names.
 
-### Remember these points
+### Check your understanding
 
-- Start with the business requirement, not a product name.
-- Distinguish what the cloud provider manages from what the customer controls.
-- Evaluate security, reliability, performance and cost together.
-
-### Real-world example
-
-A low-utilization VM left running all month can cost more than a properly sized on-premises alternative.
-
-### Instructor prompt
-
-Ask students: *What changes if the application grows tenfold, a zone becomes unavailable, or the data must remain in one jurisdiction?*
+1. How would you explain virtualization and abstraction to a nontechnical stakeholder?
+2. Which security, cost, and reliability questions would you ask before using it?
 
 ---
 
-## 05. Scalability versus elasticity
+## 01.03 Public cloud
 
-### The central idea
+### Core concept
 
-Scalability is the ability to support more load by adding resources. Elasticity is the ability to expand and contract capacity with demand. Vertical scaling changes the size of a resource; horizontal scaling changes the number of instances.
+Provider-owned shared infrastructure serves multiple tenants with logical isolation. Customers provision services on demand and pay according to pricing and usage.
 
-### Remember these points
+### What students should understand
 
-- Start with the business requirement, not a product name.
-- Distinguish what the cloud provider manages from what the customer controls.
-- Evaluate security, reliability, performance and cost together.
+- **Definition and scope:** Public cloud addresses a specific business or technical requirement.
+- **Decision criteria:** Start with workload constraints and required outcomes.
+- **Google Cloud context:** Match the service or architecture to its operational responsibilities.
+- **Tradeoffs:** Evaluate latency, security, availability, governance and pricing together.
 
-### Real-world example
+### Real-world scenario
 
-An online shop adds more application instances during peak traffic and removes them overnight.
+An online retailer scales web capacity on Google Cloud during a seasonal sale.
 
-### Instructor prompt
+### Architecture and design considerations
 
-Ask students: *What changes if the application grows tenfold, a zone becomes unavailable, or the data must remain in one jurisdiction?*
+Assess data residency, access boundaries, service quotas, cost, and the shared-responsibility boundary.
 
----
+### Teaching illustration
 
-## 06. Availability, reliability and resilience
+![Public cloud visual](../images/deployment-models.png)
 
-### The central idea
+### Exam focus
 
-Availability describes whether a service is accessible. Reliability describes consistent correct operation over time. Resilience is the ability to withstand and recover from failures. Multiple zones can reduce zonal risk, while a regional disaster recovery design addresses a different failure scope.
+- Distinguish this concept from adjacent Google Cloud products and deployment patterns.
+- Look for business requirements in scenario questions rather than memorizing names.
 
-### Remember these points
+### Check your understanding
 
-- Start with the business requirement, not a product name.
-- Distinguish what the cloud provider manages from what the customer controls.
-- Evaluate security, reliability, performance and cost together.
-
-### Real-world example
-
-Three application instances in separate zones still depend on the database being resilient.
-
-### Instructor prompt
-
-Ask students: *What changes if the application grows tenfold, a zone becomes unavailable, or the data must remain in one jurisdiction?*
+1. How would you explain public cloud to a nontechnical stakeholder?
+2. Which security, cost, and reliability questions would you ask before using it?
 
 ---
 
-## 07. IaaS, PaaS and SaaS
+## 01.04 Private cloud
 
-### The central idea
+### Core concept
 
-IaaS exposes infrastructure primitives such as VMs and networking. PaaS abstracts more of the application platform and runtime. SaaS delivers a finished application. The customer-provider responsibility boundary changes across these models.
+Cloud-style automation and self-service are dedicated to one organization, hosted on premises or by a provider. Private does not automatically mean more secure.
 
-### Remember these points
+### What students should understand
 
-- Start with the business requirement, not a product name.
-- Distinguish what the cloud provider manages from what the customer controls.
-- Evaluate security, reliability, performance and cost together.
+- **Definition and scope:** Private cloud addresses a specific business or technical requirement.
+- **Decision criteria:** Start with workload constraints and required outcomes.
+- **Google Cloud context:** Match the service or architecture to its operational responsibilities.
+- **Tradeoffs:** Evaluate latency, security, availability, governance and pricing together.
 
-### Real-world example
+### Real-world scenario
 
-Compute Engine is IaaS-oriented; Cloud Run is a managed application runtime; Google Workspace is SaaS.
+A regulated organization runs dedicated virtualized workloads while retaining its own infrastructure team.
 
-### Instructor prompt
+### Architecture and design considerations
 
-Ask students: *What changes if the application grows tenfold, a zone becomes unavailable, or the data must remain in one jurisdiction?*
+Consider capital expense, operational burden, elasticity limits, and governance.
 
----
+### Teaching illustration
 
-## 08. Public, private, hybrid and multicloud
+![Private cloud visual](../images/deployment-models.png)
 
-### The central idea
+### Exam focus
 
-Public cloud provides shared provider infrastructure with logical isolation. Private cloud is dedicated to one organization. Hybrid connects private/on-premises environments with public cloud. Multicloud uses more than one cloud provider. Hybrid and multicloud solve different problems and can coexist.
+- Distinguish this concept from adjacent Google Cloud products and deployment patterns.
+- Look for business requirements in scenario questions rather than memorizing names.
 
-### Remember these points
+### Check your understanding
 
-- Start with the business requirement, not a product name.
-- Distinguish what the cloud provider manages from what the customer controls.
-- Evaluate security, reliability, performance and cost together.
-
-### Real-world example
-
-A bank retains a legacy system on-premises while connecting it to Google Cloud analytics; a separate workload also uses another provider.
-
-### Instructor prompt
-
-Ask students: *What changes if the application grows tenfold, a zone becomes unavailable, or the data must remain in one jurisdiction?*
+1. How would you explain private cloud to a nontechnical stakeholder?
+2. Which security, cost, and reliability questions would you ask before using it?
 
 ---
 
-## 09. Virtualization, containers and serverless
+## 01.05 Hybrid cloud
 
-### The central idea
+### Core concept
 
-Virtual machines virtualize hardware with guest operating systems. Containers package application code and dependencies while sharing a host kernel. Serverless products abstract much of server provisioning and scaling, but still run on servers and retain operational responsibilities.
+Hybrid cloud integrates private or on-premises infrastructure with public cloud for a connected operating model. Connectivity, identity, and data movement are key design concerns.
 
-### Remember these points
+### What students should understand
 
-- Start with the business requirement, not a product name.
-- Distinguish what the cloud provider manages from what the customer controls.
-- Evaluate security, reliability, performance and cost together.
+- **Definition and scope:** Hybrid cloud addresses a specific business or technical requirement.
+- **Decision criteria:** Start with workload constraints and required outcomes.
+- **Google Cloud context:** Match the service or architecture to its operational responsibilities.
+- **Tradeoffs:** Evaluate latency, security, availability, governance and pricing together.
 
-### Real-world example
+### Real-world scenario
 
-A legacy application runs on Compute Engine, a microservice runs in GKE, and an event-driven container runs on Cloud Run.
+A bank keeps a core system on premises and sends approved datasets to BigQuery for analytics.
 
-### Instructor prompt
+### Architecture and design considerations
 
-Ask students: *What changes if the application grows tenfold, a zone becomes unavailable, or the data must remain in one jurisdiction?*
+Design identity federation, private connectivity, latency budgets, and failure handling.
 
----
+### Teaching illustration
 
-## 10. Cloud networking foundations
+![Hybrid cloud visual](../images/deployment-models.png)
 
-### The central idea
+### Exam focus
 
-IP addresses identify endpoints, DNS resolves names, latency is delay, bandwidth is transfer capacity and throughput is achieved transfer rate. Regions, zones, edge locations and private connections shape user experience and architecture.
+- Distinguish this concept from adjacent Google Cloud products and deployment patterns.
+- Look for business requirements in scenario questions rather than memorizing names.
 
-### Remember these points
+### Check your understanding
 
-- Start with the business requirement, not a product name.
-- Distinguish what the cloud provider manages from what the customer controls.
-- Evaluate security, reliability, performance and cost together.
-
-### Real-world example
-
-A video service can use edge caching to reduce repeated long-distance transfers.
-
-### Instructor prompt
-
-Ask students: *What changes if the application grows tenfold, a zone becomes unavailable, or the data must remain in one jurisdiction?*
+1. How would you explain hybrid cloud to a nontechnical stakeholder?
+2. Which security, cost, and reliability questions would you ask before using it?
 
 ---
 
-## 11. Shared responsibility and security
+## 01.06 Multicloud
 
-### The central idea
+### Core concept
 
-Google secures underlying infrastructure, while customers must configure access, protect data, select appropriate services and meet regulatory requirements. Exact responsibilities depend on the product and service model. Least privilege, MFA, encryption and logging are foundational.
+Multicloud uses services from more than one cloud provider. It can coexist with hybrid cloud, but adds operational complexity.
 
-### Remember these points
+### What students should understand
 
-- Start with the business requirement, not a product name.
-- Distinguish what the cloud provider manages from what the customer controls.
-- Evaluate security, reliability, performance and cost together.
+- **Definition and scope:** Multicloud addresses a specific business or technical requirement.
+- **Decision criteria:** Start with workload constraints and required outcomes.
+- **Google Cloud context:** Match the service or architecture to its operational responsibilities.
+- **Tradeoffs:** Evaluate latency, security, availability, governance and pricing together.
 
-### Real-world example
+### Real-world scenario
 
-A public storage bucket caused by an incorrect access policy is a customer configuration risk.
+A company runs analytics on Google Cloud and separate workloads on another cloud.
 
-### Instructor prompt
+### Architecture and design considerations
 
-Ask students: *What changes if the application grows tenfold, a zone becomes unavailable, or the data must remain in one jurisdiction?*
+Weigh portability against cross-cloud networking, egress cost, duplicated skills, and policy drift.
 
----
+### Teaching illustration
 
-## 12. Migration and transformation
+![Multicloud visual](../images/deployment-models.png)
 
-### The central idea
+### Exam focus
 
-Rehost, replatform, refactor, retain and retire represent different migration strategies. Transformation also involves operating processes, data, people and measurable business outcomes. Migrating a VM without changing its architecture is not the same as modernizing the application.
+- Distinguish this concept from adjacent Google Cloud products and deployment patterns.
+- Look for business requirements in scenario questions rather than memorizing names.
 
-### Remember these points
+### Check your understanding
 
-- Start with the business requirement, not a product name.
-- Distinguish what the cloud provider manages from what the customer controls.
-- Evaluate security, reliability, performance and cost together.
-
-### Real-world example
-
-A company initially rehosts a legacy service, then refactors a high-demand component to Cloud Run.
-
-### Instructor prompt
-
-Ask students: *What changes if the application grows tenfold, a zone becomes unavailable, or the data must remain in one jurisdiction?*
+1. How would you explain multicloud to a nontechnical stakeholder?
+2. Which security, cost, and reliability questions would you ask before using it?
 
 ---
 
-## 13. Business outcomes and trade-offs
+## 01.07 Infrastructure as a Service (IaaS)
 
-### The central idea
+### Core concept
 
-Evaluate agility, time to market, global reach, innovation, resilience and data-driven decisions against risks such as lock-in, skills gaps, governance complexity, variable cost and network dependency. A good cloud decision begins with business requirements.
+IaaS supplies virtualized compute, networking, and storage. The customer generally manages guest OS, middleware, applications, and data.
 
-### Remember these points
+### What students should understand
 
-- Start with the business requirement, not a product name.
-- Distinguish what the cloud provider manages from what the customer controls.
-- Evaluate security, reliability, performance and cost together.
+- **Definition and scope:** Infrastructure as a Service (IaaS) addresses a specific business or technical requirement.
+- **Decision criteria:** Start with workload constraints and required outcomes.
+- **Google Cloud context:** Match the service or architecture to its operational responsibilities.
+- **Tradeoffs:** Evaluate latency, security, availability, governance and pricing together.
 
-### Real-world example
+### Real-world scenario
 
-A healthcare analytics project prioritizes residency, privacy and reliability before selecting compute products.
+Compute Engine virtual machines support a legacy application requiring operating-system control.
 
-### Instructor prompt
+### Architecture and design considerations
 
-Ask students: *What changes if the application grows tenfold, a zone becomes unavailable, or the data must remain in one jurisdiction?*
+Check OS patching, instance hardening, backups, scaling, and total cost.
+
+### Teaching illustration
+
+![Infrastructure as a Service (IaaS) visual](../images/service-models.png)
+
+### Exam focus
+
+- Distinguish this concept from adjacent Google Cloud products and deployment patterns.
+- Look for business requirements in scenario questions rather than memorizing names.
+
+### Check your understanding
+
+1. How would you explain infrastructure as a service (iaas) to a nontechnical stakeholder?
+2. Which security, cost, and reliability questions would you ask before using it?
 
 ---
 
-## Cloud service model comparison
+## 01.08 Platform as a Service (PaaS)
 
-| Model | Customer primarily manages | Provider primarily manages | Example |
-|---|---|---|---|
-| IaaS | OS, application, data, access configuration | Physical infrastructure and virtualization | Compute Engine |
-| Managed application platform | Application, data, application configuration | More runtime and infrastructure operations | Cloud Run |
-| SaaS | Users, data use, configuration | Application and underlying stack | Google Workspace |
+### Core concept
 
-## Deployment model comparison
+PaaS provides a managed application platform so teams focus on code and data while the provider operates more of the runtime and infrastructure.
 
-| Model | Best suited to | Key trade-off |
-|---|---|
-| Public | Fast provisioning, global services | Governance and consumption management |
-| Private | Dedicated control requirements | Operational effort and capacity planning |
-| Hybrid | Existing systems and staged migration | Integration and identity complexity |
-| Multicloud | Provider diversity and specific capabilities | Operational and architectural complexity |
+### What students should understand
 
-![Cloud infrastructure illustration](../images/cloud-data-centers.png)
+- **Definition and scope:** Platform as a Service (PaaS) addresses a specific business or technical requirement.
+- **Decision criteria:** Start with workload constraints and required outcomes.
+- **Google Cloud context:** Match the service or architecture to its operational responsibilities.
+- **Tradeoffs:** Evaluate latency, security, availability, governance and pricing together.
 
-## Knowledge checks
+### Real-world scenario
 
-1. Why is cloud elasticity different from scalability?
-2. What is the customer responsible for when using a managed runtime?
-3. Why does pay-as-you-go not guarantee lower TCO?
-4. When would hybrid cloud be preferable to an immediate full migration?
-5. What is the difference between a zone outage and a region outage?
+A development team deploys an application to a managed runtime rather than maintaining VMs.
 
-### Suggested answers
+### Architecture and design considerations
 
-1. Elasticity includes contracting as well as expanding capacity to match demand.
-2. Application code, data, permissions, configuration and appropriate security controls remain customer concerns.
-3. Unused resources, data transfer, licenses and operational costs still matter.
-4. Regulatory, latency, dependency or migration constraints may require a staged approach.
-5. A zone is one failure domain within a region; region loss requires a separate recovery strategy.
+Confirm runtime constraints, portability, scaling model, and responsibility boundaries.
 
-## Hands-on practice
+### Teaching illustration
 
-Continue to [Lab 01: Cloud Shell and infrastructure exploration](../labs/01-cloud-fundamentals-exploration.md).
+![Platform as a Service (PaaS) visual](../images/service-models.png)
 
-## Official references
+### Exam focus
 
-- [Cloud Digital Leader certification](https://cloud.google.com/learn/certification/cloud-digital-leader)
-- [Cloud Digital Leader exam guide](https://cloud.google.com/learn/certification/guides/cloud-digital-leader)
-- [Google Cloud documentation](https://docs.cloud.google.com/docs/overview)
+- Distinguish this concept from adjacent Google Cloud products and deployment patterns.
+- Look for business requirements in scenario questions rather than memorizing names.
 
-**Visual in this file was generated with Microsoft Copilot.**
+### Check your understanding
+
+1. How would you explain platform as a service (paas) to a nontechnical stakeholder?
+2. Which security, cost, and reliability questions would you ask before using it?
+
+---
+
+## 01.09 Software as a Service (SaaS)
+
+### Core concept
+
+SaaS delivers a complete application to users. The provider operates the application stack while customers manage accounts, data, configuration, and usage.
+
+### What students should understand
+
+- **Definition and scope:** Software as a Service (SaaS) addresses a specific business or technical requirement.
+- **Decision criteria:** Start with workload constraints and required outcomes.
+- **Google Cloud context:** Match the service or architecture to its operational responsibilities.
+- **Tradeoffs:** Evaluate latency, security, availability, governance and pricing together.
+
+### Real-world scenario
+
+A company adopts Google Workspace for collaboration.
+
+### Architecture and design considerations
+
+Review identity, data retention, vendor terms, integration, and user lifecycle.
+
+### Teaching illustration
+
+![Software as a Service (SaaS) visual](../images/service-models.png)
+
+### Exam focus
+
+- Distinguish this concept from adjacent Google Cloud products and deployment patterns.
+- Look for business requirements in scenario questions rather than memorizing names.
+
+### Check your understanding
+
+1. How would you explain software as a service (saas) to a nontechnical stakeholder?
+2. Which security, cost, and reliability questions would you ask before using it?
+
+---
+
+## 01.10 CapEx versus OpEx
+
+### Core concept
+
+CapEx versus OpEx is a core decision area within Cloud Computing Fundamentals. Start with the business requirement, identify the relevant Google Cloud capabilities, and distinguish customer configuration from provider-managed components.
+
+### What students should understand
+
+- **Definition and scope:** CapEx versus OpEx addresses a specific business or technical requirement.
+- **Decision criteria:** Start with workload constraints and required outcomes.
+- **Google Cloud context:** Match the service or architecture to its operational responsibilities.
+- **Tradeoffs:** Evaluate latency, security, availability, governance and pricing together.
+
+### Real-world scenario
+
+An enterprise team evaluates capex versus opex for a new customer-facing application, documenting expected business value and operational constraints.
+
+### Architecture and design considerations
+
+Validate security, availability, performance, cost, and governance before selecting the solution.
+
+### Teaching illustration
+
+![CapEx versus OpEx visual](../images/global-infrastructure.png)
+
+### Exam focus
+
+- Distinguish this concept from adjacent Google Cloud products and deployment patterns.
+- Look for business requirements in scenario questions rather than memorizing names.
+
+### Check your understanding
+
+1. How would you explain capex versus opex to a nontechnical stakeholder?
+2. Which security, cost, and reliability questions would you ask before using it?
+
+---
+
+## 01.11 Shared responsibility and cloud economics
+
+### Core concept
+
+Cloud providers secure the underlying service infrastructure; customers remain accountable for their data, identities, configurations, and workload-specific controls. Exact responsibilities vary by service.
+
+### What students should understand
+
+- **Definition and scope:** Shared responsibility and cloud economics addresses a specific business or technical requirement.
+- **Decision criteria:** Start with workload constraints and required outcomes.
+- **Google Cloud context:** Match the service or architecture to its operational responsibilities.
+- **Tradeoffs:** Evaluate latency, security, availability, governance and pricing together.
+
+### Real-world scenario
+
+Compare customer patching duties for Compute Engine with managed Cloud Run.
+
+### Architecture and design considerations
+
+Document control owners and verify IAM, encryption, monitoring, and compliance.
+
+### Teaching illustration
+
+![Shared responsibility and cloud economics visual](../images/global-infrastructure.png)
+
+### Exam focus
+
+- Distinguish this concept from adjacent Google Cloud products and deployment patterns.
+- Look for business requirements in scenario questions rather than memorizing names.
+
+### Check your understanding
+
+1. How would you explain shared responsibility and cloud economics to a nontechnical stakeholder?
+2. Which security, cost, and reliability questions would you ask before using it?
+
+---
+
+## Related hands-on labs
+
+- [Lab 01: Create a Google Cloud account and project](../labs/01-create-a-google-cloud-account-and-project.md)
+- [Lab 02: Explore Cloud Console and Cloud Shell](../labs/02-explore-cloud-console-and-cloud-shell.md)
+- [Lab 03: Install and configure Google Cloud CLI](../labs/03-install-and-configure-google-cloud-cli.md)
+
+## Further reading
+- [Google Cloud documentation](https://cloud.google.com/docs)
+- [Google Cloud training](https://cloud.google.com/learn/training)
+
+## Source and illustration note
+Visuals in this module were generated with Microsoft Copilot. Product names are used for educational identification; confirm current capabilities in official documentation.

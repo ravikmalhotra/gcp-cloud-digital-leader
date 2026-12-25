@@ -1,0 +1,9 @@
+/* @theme ravi-gcp */
+@import 'default';
+section { font-family: Aptos, Arial, sans-serif; background: #f8fbff; color:#18365b; padding: 64px 72px 72px; font-size: 28px; }
+section h1 { color:#1765d1; font-size: 44px; margin-bottom: 22px; }
+section h2 { color:#0a7e91; font-size: 33px; }
+section p, section li { line-height:1.28; }
+section img { max-height: 360px; object-fit:contain; }
+section::after { content: 'Ravi K Malhotra | https://ravikmalhotra.github.io | https://github.com/ravikmalhotra'; position:absolute; bottom: 18px; left: 48px; right: 48px; font-size: 13px; color:#3d638a; border-top:1px solid #b9cfe9; padding-top:7px; white-space:nowrap; }
+section.lead {background:#eaf4ff;}
