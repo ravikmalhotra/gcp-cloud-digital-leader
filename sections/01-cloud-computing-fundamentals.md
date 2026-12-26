@@ -3,7 +3,7 @@
 
 # MODULE 01
 
-## Cloud Computing Fundamentals
+## Cloud Computing Fundamentals -
 
 ### GCP - Cloud Digital Leader by Ravi K Malhotra
 
